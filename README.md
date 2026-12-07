@@ -5,7 +5,7 @@ Data Science and Economics student at Rutgers University Honors College (minor i
 
 **Portfolio:**
 
-**What I'm working on: **
+**What I'm working on:** 
 Founding Engineer at Vita Prep. Building an OpenAI-powered candidate evaluation tool and full-stack portals with Python, React, Docker, and Google Cloud Platform.
 IT and Web Development at ACE Endocrinology. Designing and developing Phoenix Health, a concierge services website for the clinic.
 UI/UX at Rutgers Hack4Impact. Designing the interface and global leaderboard for Love Blue's beach cleanup app in Figma.
