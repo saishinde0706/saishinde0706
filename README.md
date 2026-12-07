@@ -11,6 +11,7 @@ IT and Web Development at ACE Endocrinology. Designing and developing Phoenix He
 UI/UX at Rutgers Hack4Impact. Designing the interface and global leaderboard for Love Blue's beach cleanup app in Figma.
 
 **Featured projects:**
+
 Habit and Study Tracker: A full-stack app for logging habits and study sessions with streak counters and a heatmap. Built with JavaScript, Node.js, PostgreSQL, and Docker Compose.
 
 FNOL Insurance Claims Chatbot: A Python chatbot built for Cogitate Insurance that guides customers through a First Notice of Loss, extracts claim details from free text, and outputs standardized JSON claim records. Uses the OpenAI API for sentiment detection and multi-language support.
