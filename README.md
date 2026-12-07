@@ -1,7 +1,4 @@
 # About me
-
-**saishinde0706/saishinde0706** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
 Hi, I'm Sai Shinde
 
 Data Science and Economics student at Rutgers University Honors College (minor in Computer Science). I build full-stack tools, design interfaces people enjoy using, and turn data into decisions.
