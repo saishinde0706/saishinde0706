@@ -26,9 +26,13 @@ CaptionCrafter An AI-powered image captioning tool that generates creative, desc
 RAG Document Assistant An AI document assistant that answers questions about any uploaded PDF. Uses IBM watsonx.ai for the language model and embeddings, LangChain for the retrieval pipeline and text splitting, Chroma as the vector database, and Gradio for the drag-and-drop interface.
 
 **Tech stack**
+
 Languages: Python, SQL (PostgreSQL), JavaScript, HTML/CSS, R
+
 Frameworks and libraries: React, Node.js, pandas, NumPy, Matplotlib
+
 Tools and platforms: Figma, Microsoft Excel, Power BI, Tableau, OpenAI API
+
 Developer tools: Git, GitHub, Docker, Google Cloud Platform, REST APIs, VS Code, RStudio
 
 **Ask me about:**
